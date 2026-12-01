@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/danielRMota/meusite2.git"
+    "url": "git+https://github.com/danielRMota/PizzariaLaItaliana.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/danielRMota/meusite2/issues"
+    "url": "https://github.com/danielRMota/PizzariaLaItaliana/issues"
   },
-  "homepage": "https://github.com/danielRMota/meusite2#readme",
+  "homepage": "https://github.com/danielRMota/PizzariaLaItaliana#readme",
   "dependencies": {
     "express": "^5.3.0"
   }
